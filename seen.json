@@ -73,7 +73,7 @@
       "firstSeen": "2026-11-11T13:10:30.328Z"
     },
     "https://valemaisimoveis.com.br/imovel/casa-pingo-de-ouro-guaratingueta-sp-2-quartos-1745": {
-      "price": 1500,
+      "price": 1200,
       "title": "Pingo de Ouro, Guaratinguetá - SP",
       "site": "Vale Mais",
       "firstSeen": "2026-11-11T13:10:30.328Z"
@@ -329,12 +329,24 @@
       "title": "CA1178-REDG",
       "site": "Imobiliária 3A",
       "firstSeen": "2026-11-25T20:20:26.567Z"
+    },
+    "https://www.wanorimoveis.com.br/imovel/casa-guaratingueta-3-quartos-40-m/CA1147-WANO": {
+      "price": 1800,
+      "title": "CA1147-WANO",
+      "site": "Wanor França",
+      "firstSeen": "2026-11-30T23:51:55.960Z"
+    },
+    "https://valemaisimoveis.com.br/imovel/casa-parque-das-alamedas-guaratingueta-sp-4-quartos-250m2-CA1423": {
+      "price": 1800,
+      "title": "Parque das Alamedas, Guaratinguetá - SP",
+      "site": "Vale Mais",
+      "firstSeen": "2026-11-30T23:52:11.323Z"
     }
   },
   "counts": {
-    "Wanor França": 6,
+    "Wanor França": 7,
     "Imobiliária 3A": 3,
-    "Vale Mais": 10,
+    "Vale Mais": 11,
     "Ferri Loriggio": 30,
     "Oliveira Alves": 0,
     "Rony": 7,
