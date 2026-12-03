@@ -341,15 +341,27 @@
       "title": "Parque das Alamedas, Guaratinguetá - SP",
       "site": "Vale Mais",
       "firstSeen": "2026-11-30T23:52:11.323Z"
+    },
+    "https://www.imobiliaria3a.com/imovel/casa-guaratingueta-1-quarto/CA0259-REDG": {
+      "price": 1500,
+      "title": "CA0259-REDG",
+      "site": "Imobiliária 3A",
+      "firstSeen": "2026-12-03T02:32:28.737Z"
+    },
+    "https://ferriloriggio.com.br/locacao/L01310-casa-para-alugar-no-bairro-sao-manoel-guaratingueta": {
+      "price": 650,
+      "title": "CÓD. L01310",
+      "site": "Ferri Loriggio",
+      "firstSeen": "2026-12-03T02:32:48.736Z"
     }
   },
   "counts": {
-    "Wanor França": 7,
+    "Wanor França": 6,
     "Imobiliária 3A": 4,
-    "Vale Mais": 11,
-    "Ferri Loriggio": 30,
+    "Vale Mais": 9,
+    "Ferri Loriggio": 31,
     "Oliveira Alves": 0,
-    "Rony": 6,
+    "Rony": 5,
     "Domos": 0
   }
 }
