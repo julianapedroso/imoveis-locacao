@@ -353,12 +353,18 @@
       "title": "CÓD. L01310",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-03T02:32:48.736Z"
+    },
+    "https://valemaisimoveis.com.br/imovel/casa-parque-das-alamedas-guaratingueta-sp-2-quartos-250m2-2093": {
+      "price": 1800,
+      "title": "Parque das Alamedas, Guaratinguetá - SP",
+      "site": "Vale Mais",
+      "firstSeen": "2026-12-04T14:05:25.200Z"
     }
   },
   "counts": {
     "Wanor França": 6,
     "Imobiliária 3A": 4,
-    "Vale Mais": 9,
+    "Vale Mais": 11,
     "Ferri Loriggio": 31,
     "Oliveira Alves": 0,
     "Rony": 5,
