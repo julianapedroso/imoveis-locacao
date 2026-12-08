@@ -365,11 +365,29 @@
       "title": "CA2279-WANO",
       "site": "Wanor França",
       "firstSeen": "2026-12-05T19:01:32.558Z"
+    },
+    "https://www.imobiliaria3a.com/imovel/casa-guaratingueta-2-quartos-110-m/CA0469-REDG": {
+      "price": 1600,
+      "title": "CA0469-REDG",
+      "site": "Imobiliária 3A",
+      "firstSeen": "2026-12-08T00:15:08.387Z"
+    },
+    "https://www.imobiliaria3a.com/imovel/casa-guaratingueta-2-quartos-70-m/CA1180-REDG": {
+      "price": 1800,
+      "title": "CA1180-REDG",
+      "site": "Imobiliária 3A",
+      "firstSeen": "2026-12-08T00:15:08.387Z"
+    },
+    "https://ferriloriggio.com.br/locacao/L00855-casa-com-1-quarto-1-banheiro-e-62m-para-alugar-no-bairro-centro-guaratingueta": {
+      "price": 1000,
+      "title": "CÓD. L00855",
+      "site": "Ferri Loriggio",
+      "firstSeen": "2026-12-08T00:15:26.603Z"
     }
   },
   "counts": {
     "Wanor França": 7,
-    "Imobiliária 3A": 4,
+    "Imobiliária 3A": 6,
     "Vale Mais": 11,
     "Ferri Loriggio": 30,
     "Oliveira Alves": 0,
