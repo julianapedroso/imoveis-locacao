@@ -67,7 +67,7 @@
       "firstSeen": "2026-11-11T13:10:25.305Z"
     },
     "https://valemaisimoveis.com.br/imovel/casa-campinho-guaratingueta-sp-2-quartos-81.59m2-1995": {
-      "price": 1400,
+      "price": 1300,
       "title": "Campinho, Guaratinguetá - SP",
       "site": "Vale Mais",
       "firstSeen": "2026-11-11T13:10:30.328Z"
@@ -383,6 +383,108 @@
       "title": "CÓD. L00855",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-08T00:15:26.603Z"
+    },
+    "https://valemaisimoveis.com.br/imovel/casa-campinho-guaratingueta-sp-2-quartos-80m2-CA1444": {
+      "price": 850,
+      "title": "Campinho, Guaratinguetá - SP",
+      "site": "Vale Mais",
+      "firstSeen": "2026-12-10T01:14:17.407Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/730-ponto-comercial-com-1-banheiro-centro-guaratingueta": {
+      "price": 900,
+      "title": "CÓD. 730",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/245-casa-com-2-quartos-e-1-banheiro-vila-dos-comerciarios-i-guaratingueta": {
+      "price": 1150,
+      "title": "CÓD. 245",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/21-apartamento-residencial-nino-guaratingueta": {
+      "price": 1800,
+      "title": "CÓD. 21",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/604-apartamento-com-2-quartos-e-2-banheiros-parque-sao-francisco-guaratingueta": {
+      "price": 1400,
+      "title": "CÓD. 604",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/640-kitnet-com-1-quarto-e-1-banheiro-doutor-walter-arantes-guaratingueta": {
+      "price": 800,
+      "title": "CÓD. 640",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/605-apartamento-com-2-quartos-e-1-banheiro-jardim-coelho-neto-guaratingueta": {
+      "price": 1500,
+      "title": "CÓD. 605",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/720-sala-comercial-com-2-banheiros-parque-residencial-beira-rio-guaratingueta": {
+      "price": 850,
+      "title": "CÓD. 720",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/3-loja-com-1-banheiro-vila-comendador-rodrigues-alves-guaratingueta": {
+      "price": 1500,
+      "title": "CÓD. 3",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/706-kitnet-com-1-quarto-e-1-banheiro-parque-residencial-beira-rio-guaratingueta": {
+      "price": 850,
+      "title": "CÓD. 706",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/29-apartamento-com-3-quartos-e-3-banheiros-jardim-rony-guaratingueta": {
+      "price": 1800,
+      "title": "CÓD. 29",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/68-casa-com-1-banheiro-pedregulho-guaratingueta": {
+      "price": 800,
+      "title": "CÓD. 68",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/532-ponto-comercial-com-52m-centro-guaratingueta": {
+      "price": 900,
+      "title": "CÓD. 532",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/167-ponto-comercial-com-1-banheiro-e-50m-figueira-guaratingueta": {
+      "price": 1000,
+      "title": "CÓD. 167",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/265-terreno-comercial-com-6000m-pingo-de-ouro-guaratingueta": {
+      "price": 1200,
+      "title": "CÓD. 265",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/507-terreno-comercial-jardim-do-vale-guaratingueta": {
+      "price": 1000,
+      "title": "CÓD. 507",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/117-apartamento-com-2-quartos-e-1-banheiro-vila-comendador-rodrigues-alves-guaratingueta": {
+      "price": 1400,
+      "title": "CÓD. 117",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-10T01:14:39.675Z"
     }
   },
   "counts": {
@@ -390,7 +492,7 @@
     "Imobiliária 3A": 6,
     "Vale Mais": 11,
     "Ferri Loriggio": 30,
-    "Oliveira Alves": 0,
+    "Oliveira Alves": 29,
     "Rony": 5,
     "Domos": 0
   }
