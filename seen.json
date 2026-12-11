@@ -485,15 +485,21 @@
       "title": "CÓD. 117",
       "site": "Oliveira Alves",
       "firstSeen": "2026-12-10T01:14:39.675Z"
+    },
+    "https://valemaisimoveis.com.br/imovel/casa-jardim-do-vale-guaratingueta-sp-2-quartos-80m2-CA1240": {
+      "price": 1300,
+      "title": "Jardim do Vale, Guaratinguetá - SP",
+      "site": "Vale Mais",
+      "firstSeen": "2026-12-11T04:01:29.397Z"
     }
   },
   "counts": {
     "Wanor França": 7,
-    "Imobiliária 3A": 6,
-    "Vale Mais": 11,
+    "Imobiliária 3A": 7,
+    "Vale Mais": 12,
     "Ferri Loriggio": 30,
     "Oliveira Alves": 29,
-    "Rony": 5,
+    "Rony": 6,
     "Domos": 0
   }
 }
