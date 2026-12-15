@@ -427,7 +427,7 @@
       "firstSeen": "2026-12-10T01:14:39.675Z"
     },
     "https://imobiliariaoliveiraalves.com/locacao/720-sala-comercial-com-2-banheiros-parque-residencial-beira-rio-guaratingueta": {
-      "price": 850,
+      "price": 900,
       "title": "CÓD. 720",
       "site": "Oliveira Alves",
       "firstSeen": "2026-12-10T01:14:39.675Z"
@@ -497,13 +497,25 @@
       "title": "CÓD. L00783",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-12T03:55:09.870Z"
+    },
+    "https://www.imobiliaria3a.com/imovel/casa-guaratingueta-3-quartos-97-m/CA0927-REDG": {
+      "price": 1600,
+      "title": "CA0927-REDG",
+      "site": "Imobiliária 3A",
+      "firstSeen": "2026-12-15T08:10:05.302Z"
+    },
+    "https://www.rony.com.br/imoveis/casa-para-aluguel-vila-jacobelli-guaratingueta/4214": {
+      "price": 1400,
+      "title": "Aluguel",
+      "site": "Rony",
+      "firstSeen": "2026-12-15T08:10:41.995Z"
     }
   },
   "counts": {
     "Wanor França": 7,
     "Imobiliária 3A": 7,
-    "Vale Mais": 11,
-    "Ferri Loriggio": 29,
+    "Vale Mais": 10,
+    "Ferri Loriggio": 30,
     "Oliveira Alves": 29,
     "Rony": 6,
     "Domos": 0
