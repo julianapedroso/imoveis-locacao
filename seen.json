@@ -509,14 +509,20 @@
       "title": "Aluguel",
       "site": "Rony",
       "firstSeen": "2026-12-15T08:10:41.995Z"
+    },
+    "https://ferriloriggio.com.br/locacao/L01310-casa-com-1-quarto-e-1-banheiro-para-alugar-no-bairro-sao-manoel-guaratingueta": {
+      "price": 650,
+      "title": "CÓD. L01310",
+      "site": "Ferri Loriggio",
+      "firstSeen": "2026-12-17T17:01:51.638Z"
     }
   },
   "counts": {
-    "Wanor França": 6,
+    "Wanor França": 5,
     "Imobiliária 3A": 5,
     "Vale Mais": 10,
     "Ferri Loriggio": 30,
-    "Oliveira Alves": 28,
+    "Oliveira Alves": 27,
     "Rony": 6,
     "Domos": 0
   }
