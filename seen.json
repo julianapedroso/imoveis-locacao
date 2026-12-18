@@ -515,11 +515,17 @@
       "title": "CÓD. L01310",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-17T17:01:51.638Z"
+    },
+    "https://www.imobiliaria3a.com/imovel/casa-guaratingueta-1-quarto-40-m/CA0196-REDG": {
+      "price": 1000,
+      "title": "CA0196-REDG",
+      "site": "Imobiliária 3A",
+      "firstSeen": "2026-12-18T16:34:46.284Z"
     }
   },
   "counts": {
     "Wanor França": 5,
-    "Imobiliária 3A": 5,
+    "Imobiliária 3A": 6,
     "Vale Mais": 10,
     "Ferri Loriggio": 30,
     "Oliveira Alves": 27,
