@@ -493,7 +493,7 @@
       "firstSeen": "2026-12-11T04:01:29.397Z"
     },
     "https://ferriloriggio.com.br/locacao/L00783-casa-com-2-quartos-e-57m-para-alugar-no-bairro-figueira-guaratingueta": {
-      "price": 1300,
+      "price": 1400,
       "title": "CÓD. L00783",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-12T03:55:09.870Z"
@@ -521,15 +521,21 @@
       "title": "CA0196-REDG",
       "site": "Imobiliária 3A",
       "firstSeen": "2026-12-18T16:34:46.284Z"
+    },
+    "https://ferriloriggio.com.br/locacao/L01318-casa-com-2-quartos-1-banheiro-e-56m-para-alugar-no-bairro-santa-rita-guaratingueta": {
+      "price": 1500,
+      "title": "CÓD. L01318",
+      "site": "Ferri Loriggio",
+      "firstSeen": "2026-12-19T15:40:24.527Z"
     }
   },
   "counts": {
     "Wanor França": 5,
     "Imobiliária 3A": 6,
     "Vale Mais": 10,
-    "Ferri Loriggio": 30,
-    "Oliveira Alves": 27,
-    "Rony": 6,
+    "Ferri Loriggio": 29,
+    "Oliveira Alves": 28,
+    "Rony": 8,
     "Domos": 0
   }
 }
