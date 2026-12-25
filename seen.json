@@ -527,13 +527,19 @@
       "title": "CÓD. L01318",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-19T15:40:24.527Z"
+    },
+    "https://ferriloriggio.com.br/locacao/L04199-casa-com-2-quartos-1-banheiro-e-115m-para-alugar-no-bairro-figueira-guaratingueta": {
+      "price": 1200,
+      "title": "CÓD. L04199",
+      "site": "Ferri Loriggio",
+      "firstSeen": "2026-12-25T17:28:10.837Z"
     }
   },
   "counts": {
     "Wanor França": 5,
     "Imobiliária 3A": 6,
     "Vale Mais": 10,
-    "Ferri Loriggio": 29,
+    "Ferri Loriggio": 30,
     "Oliveira Alves": 27,
     "Rony": 7,
     "Domos": 0
