@@ -533,6 +533,30 @@
       "title": "CÓD. L04199",
       "site": "Ferri Loriggio",
       "firstSeen": "2026-12-25T17:28:10.837Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/733-apartamento-com-2-quartos-e-1-banheiro-olaria-jose-benedito-guaratingueta": {
+      "price": 1200,
+      "title": "CÓD. 733",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-31T18:21:17.095Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/732-apartamento-com-2-quartos-e-2-banheiros-vila-eliana-maria-guaratingueta": {
+      "price": 1400,
+      "title": "CÓD. 732",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-31T18:21:17.095Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/189-kitnet-com-1-quarto-e-1-banheiro-jardim-do-vale-guaratingueta": {
+      "price": 850,
+      "title": "CÓD. 189",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-31T18:21:17.095Z"
+    },
+    "https://imobiliariaoliveiraalves.com/locacao/206-kitnet-com-1-quarto-e-1-banheiro-jardim-do-vale-guaratingueta": {
+      "price": 850,
+      "title": "CÓD. 206",
+      "site": "Oliveira Alves",
+      "firstSeen": "2026-12-31T18:21:17.095Z"
     }
   },
   "counts": {
@@ -540,8 +564,8 @@
     "Imobiliária 3A": 6,
     "Vale Mais": 10,
     "Ferri Loriggio": 30,
-    "Oliveira Alves": 25,
-    "Rony": 7,
+    "Oliveira Alves": 29,
+    "Rony": 8,
     "Domos": 0
   }
 }
